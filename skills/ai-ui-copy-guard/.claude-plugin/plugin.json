@@ -1,0 +1,23 @@
+{
+  "name": "ai-ui-copy-guard",
+  "description": "Audits and fixes AI-generated UI copy (microcopy): placeholder leftovers, robotic AI tone, inconsistent terminology, i18n and accessibility problems. Produces a severity-ranked report and applies professional text-only rewrites.",
+  "version": "1.0.0",
+  "author": {
+    "name": "HamidReza Mehrabadi",
+    "url": "https://github.com/hmplus28"
+  },
+  "homepage": "https://github.com/hmplus28/AI-UI-Copy-Guard",
+  "repository": "https://github.com/hmplus28/AI-UI-Copy-Guard",
+  "license": "MIT",
+  "keywords": [
+    "ui-copy",
+    "microcopy",
+    "ux-writing",
+    "audit",
+    "i18n",
+    "rtl",
+    "accessibility",
+    "claude-code",
+    "agent-skills"
+  ]
+}
