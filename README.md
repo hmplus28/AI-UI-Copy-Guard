@@ -1,3 +1,5 @@
+**🇺🇸 English** | [🇮🇷 فارسی (Persian)](README.fa.md)
+
 # AI UI Copy Guard
 
 > A Claude Code skill that audits and fixes AI-generated UI copy - placeholder text, lorem ipsum leftovers, robotic AI tone, inconsistent terminology, i18n and accessibility problems - before your app ships.
